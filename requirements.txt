@@ -1,0 +1,10 @@
+# Project dependencies for the KYC OCR Flask app
+# NOTE: Tesseract OCR engine itself is a system dependency and must be
+# installed separately (https://github.com/tesseract-ocr/tesseract).
+
+Flask>=2.0,<3.0
+pillow>=9.0
+pytesseract>=0.3.10
+
+# Optional / recommended for production
+gunicorn>=20.1.0
